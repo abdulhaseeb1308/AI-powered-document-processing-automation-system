@@ -1,0 +1,6 @@
+pymupdf
+easyocr
+transformers
+timm
+reportlab
+huggingface-hub
